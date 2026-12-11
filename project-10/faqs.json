@@ -1,0 +1,34 @@
+[
+    {
+        "question": "What are your opening hours?",
+        "answer": "We are open Monday to Saturday, 9am to 6pm. We are closed on Sundays."
+    },
+    {
+        "question": "How long does delivery take?",
+        "answer": "Delivery takes 2 to 5 working days inside Lagos and 5 to 7 working days elsewhere."
+    },
+    {
+        "question": "Do you deliver outside Lagos?",
+        "answer": "Yes, we deliver to all states in Nigeria. Delivery fees depend on the location."
+    },
+    {
+        "question": "How can I pay for my order?",
+        "answer": "You can pay by bank transfer or by card. We start processing your order once payment is confirmed."
+    },
+    {
+        "question": "What is your return policy?",
+        "answer": "You can return unused items in their original box within 7 days of delivery."
+    },
+    {
+        "question": "How can I track my order?",
+        "answer": "We send a tracking message to your phone number once your order leaves the shop."
+    },
+    {
+        "question": "What sizes do you sell?",
+        "answer": "We sell sizes 38 to 46. Message us if you need a size that is not on the website."
+    },
+    {
+        "question": "How can I contact you?",
+        "answer": "Send us a message on WhatsApp or email us, and we will reply within one working day."
+    }
+]
